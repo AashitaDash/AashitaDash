@@ -1,22 +1,42 @@
-# AashitaVerse — Beyond the Code
+![Aashita Dash — Developer, AI explorer, Researcher](assets/profile-banner.svg)
 
-![Animated AashitaVerse mountain kingdom](docs/world.svg)
+### 01 / Player profile
 
-I'm Aashita Dash, a computer science engineering student exploring AI, machine learning and full-stack development.
+I'm Aashita, a Computer Science & Engineering student at KIIT University. I enjoy building intelligent systems, experimenting with new ideas and turning research into working software.
 
-## Explore the kingdom
+**Current quest:** Build useful products at the intersection of AI and software engineering.
 
-- [Wildlife Sanctuary](https://github.com/AashitaDash/national-wildlife-conservation-intelligence)
-- [F1 Racing Arena](https://github.com/AashitaDash/f1_lap_predictor)
-- [Justice Tower](https://github.com/AashitaDash/judgementsummarizer)
-- [AegisAI Lab](https://github.com/AashitaDash/AegisAI)
-- [Intelligent Library](https://github.com/AashitaDash/books-recommendation)
-- [SAP District](https://github.com/AashitaDash/vendor-management-sap-cap)
-- [GlassyUI Studio](https://github.com/AashitaDash/GlassyUI-Components)
-- [Retro Arcade](https://github.com/AashitaDash/TicTacToe)
+### 02 / Project inventory
 
-## Explorer's journal
+| Project | Field |
+| :--- | :--- |
+| [National Wildlife Conservation Intelligence](https://github.com/AashitaDash/national-wildlife-conservation-intelligence) | Conservation technology |
+| [Judgement Summarizer](https://github.com/AashitaDash/judgementsummarizer) | Legal technology |
+| [Hybrid Book Recommendation](https://github.com/AashitaDash/books-recommendation) | Machine learning |
+| [F1 Lap Predictor](https://github.com/AashitaDash/f1_lap_predictor) | Predictive modelling |
+| [SAP Vendor Management](https://github.com/AashitaDash/vendor-management-sap-cap) | Enterprise software |
+| [GlassyUI Components](https://github.com/AashitaDash/GlassyUI-Components) | Interface design |
 
-Building intelligent applications, learning advanced DSA and exploring generative AI.
+### 03 / Skill inventory
 
-[LinkedIn](https://www.linkedin.com/in/aashita-dash-b4153928a) · [Portfolio](https://aashitadash.my.canva.site/hi-i-m-aashita-dash) · [All repositories](https://github.com/AashitaDash?tab=repositories)
+| Domain | Tools |
+| :--- | :--- |
+| Frontend | React · TypeScript · JavaScript · Tailwind CSS |
+| Backend | Python · FastAPI · Flask · Django · Node.js |
+| Data & AI | SQL · FAISS · NLP · Machine Learning |
+| Engineering | Git · Docker · C++ · Java |
+
+### 04 / Milestones unlocked
+
+- Published research on generative artificial intelligence — IJSAT, 2025
+- SAP BTP certification
+- GirlScript Summer of Code contributor
+- Public speaking and content team leadership
+
+### 05 / Find me
+
+[LinkedIn](https://www.linkedin.com/in/aashita-dash-b4153928a) · [Portfolio](https://aashitadash.my.canva.site/hi-i-m-aashita-dash) · [Repository archive](https://github.com/AashitaDash?tab=repositories)
+
+---
+
+<sub>Always a work in progress.</sub>

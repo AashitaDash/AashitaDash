@@ -84,6 +84,8 @@ const aashita = {
 
 ## 📊 LEVEL 05 · Player activity
 
+![Pac-Man contribution animation](https://raw.githubusercontent.com/AashitaDash/AashitaDash/output/pacman-contribution-graph-dark.svg)
+
 [Explore my GitHub contributions](https://github.com/AashitaDash?tab=overview)
 
 <div align="center">

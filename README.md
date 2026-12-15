@@ -61,20 +61,11 @@ const aashita = {
 
 ## 🏅 LEVEL 04 · Achievements unlocked
 
-
-- Published research on generative artificial intelligence — IJSAT, 2025
-- SAP BTP certification
-- GirlScript Summer of Code contributor
-- Public speaking and content team leadership
-
+![Achievements: Published researcher, SAP BTP certified, GirlScript Summer of Code contributor, public speaking and content team leadership](assets/achievement-bento.svg)
 
 ## 📜 Side quest · Journey log
 
-| Year | Milestone |
-|---|---|
-| 2023 | Started B.Tech in Computer Science |
-| 2025 | Published research on generative AI |
-| 2026 | Open-source contributions and applied AI projects |
+![2023: Started B.Tech CSE. 2025: Published generative AI research. 2026: Open-source contributions and applied AI projects.](assets/journey-timeline.svg)
 
 <details>
 <summary>🔑 Discover a secret achievement</summary>

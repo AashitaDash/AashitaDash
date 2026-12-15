@@ -11,7 +11,7 @@
 
 ## 🎮 LEVEL 01 · Meet the player
 
-![Animated waving player greeting](assets/waving-player.svg)
+![Animated cozy coding workspace](assets/cozy-coding.svg)
 
 ```typescript
 const aashita = {

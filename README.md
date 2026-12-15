@@ -82,13 +82,9 @@ const aashita = {
 
 </details>
 
-## 📊 LEVEL 05 · Player statistics
+## 📊 LEVEL 05 · Player activity
 
-<div align="center">
-<img width="95%" src="https://streak-stats.demolab.com?user=AashitaDash&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-<img width="95%" src="https://github-profile-trophy.screw-hand.vercel.app/?username=AashitaDash&theme=tokyonight&no-frame=true&column=4" alt="GitHub trophies"/>
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=AashitaDash&bg_color=171b24&color=c4a7e7&line=a78bfa&point=ffffff&hide_border=true" alt="Contribution activity graph"/>
-</div>
+[Explore my GitHub contributions](https://github.com/AashitaDash?tab=overview)
 
 <div align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ac85db,50:553b86,100:171b35&height=110&section=footer" alt="Footer"/>

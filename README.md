@@ -1,32 +1,22 @@
-# Hi there 👋, I'm Aashita Dash
+# AashitaVerse — Beyond the Code
 
-💻 Computer Science Engineering Student
+![Animated AashitaVerse mountain kingdom](docs/world.svg)
 
-🌱 Currently exploring:
-- Data Structures & Algorithms
-- Full Stack Development
-- Artificial Intelligence & Machine Learning
+I'm Aashita Dash, a computer science engineering student exploring AI, machine learning and full-stack development.
 
-🚀 Projects:
-- AI Crop Yield Prediction
-- Haviaa-Maid Services App
-- Trackora
-- Hybrid Book Recommendation System
+## Explore the kingdom
 
-🏆 Hackathons:
-- Adobe India Hackathon
-- DebugOn (IIIT Delhi)
-- Product Space
+- [Wildlife Sanctuary](https://github.com/AashitaDash/national-wildlife-conservation-intelligence)
+- [F1 Racing Arena](https://github.com/AashitaDash/f1_lap_predictor)
+- [Justice Tower](https://github.com/AashitaDash/judgementsummarizer)
+- [AegisAI Lab](https://github.com/AashitaDash/AegisAI)
+- [Intelligent Library](https://github.com/AashitaDash/books-recommendation)
+- [SAP District](https://github.com/AashitaDash/vendor-management-sap-cap)
+- [GlassyUI Studio](https://github.com/AashitaDash/GlassyUI-Components)
+- [Retro Arcade](https://github.com/AashitaDash/TicTacToe)
 
-📚 Currently Learning:
-- Advanced DSA
-- React.js
-- Generative AI Applications
+## Explorer's journal
 
-📫 Connect with me:
-- LinkedIn: www.linkedin.com/in/aashita-dash-b4153928a
-- Portfolio: https://aashitadash.my.canva.site/hi-i-m-aashita-dash
-- Email: dashaashita@gmail.com
+Building intelligent applications, learning advanced DSA and exploring generative AI.
 
-⚡ Fun Fact:
-I love solving coding problems, participating in hackathons, and building AI-powered applications.
+[LinkedIn](https://www.linkedin.com/in/aashita-dash-b4153928a) · [Portfolio](https://aashitadash.my.canva.site/hi-i-m-aashita-dash) · [All repositories](https://github.com/AashitaDash?tab=repositories)

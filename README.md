@@ -11,7 +11,7 @@
 
 ## 🎮 LEVEL 01 · Meet the player
 
-![Player character card](assets/player-card.svg)
+![Animated waving player greeting](assets/waving-player.svg)
 
 ```typescript
 const aashita = {
@@ -75,6 +75,8 @@ const aashita = {
 </details>
 
 ## 📊 LEVEL 05 · Player activity
+
+![Daily public GitHub developer telemetry](assets/telemetry.svg)
 
 ![Pac-Man contribution animation](https://raw.githubusercontent.com/AashitaDash/AashitaDash/output/pacman-contribution-graph-dark.svg)
 

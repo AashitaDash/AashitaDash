@@ -7,6 +7,8 @@
 <img src="https://komarev.com/ghpvc/?username=AashitaDash&color=7655a6&style=for-the-badge&label=VISITORS" alt="Profile views"/>
 </div>
 
+![Game loading sequence](assets/boot.svg)
+
 ## 🎮 LEVEL 01 · Meet the player
 
 ![Player character card](assets/player-card.svg)
@@ -22,6 +24,10 @@ const aashita = {
 ```
 
 ## ⚔️ LEVEL 02 · Quest log
+
+<a href="https://github.com/AashitaDash/national-wildlife-conservation-intelligence"><img width="48%" src="assets/quest-wildlife.svg" alt="Wildlife Intelligence"/></a> <a href="https://github.com/AashitaDash/judgementsummarizer"><img width="48%" src="assets/quest-legal.svg" alt="Judgement Summarizer"/></a>
+
+<a href="https://github.com/AashitaDash/books-recommendation"><img width="48%" src="assets/quest-books.svg" alt="Book Recommender"/></a> <a href="https://github.com/AashitaDash/f1_lap_predictor"><img width="48%" src="assets/quest-f1.svg" alt="F1 Lap Predictor"/></a>
 
 
 | Project | Field |
@@ -89,6 +95,6 @@ const aashita = {
 [Explore my GitHub contributions](https://github.com/AashitaDash?tab=overview)
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ac85db,50:553b86,100:171b35&height=110&section=footer" alt="Footer"/>
+<img width="100%" src="assets/mountain-footer.svg" alt="Game saved"/>
 <sub>Game saved. Adventure continues.</sub>
 </div>

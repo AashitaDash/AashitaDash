@@ -1,12 +1,26 @@
-![Hi, this is Aashita! Animated game introduction](assets/intro-terminal.svg)
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:171b35,50:553b86,100:ac85db&height=220&section=header&text=Aashita%20Dash&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%2F%20Researcher%20%2F%20Curious%20Human&descAlignY=60" alt="Aashita Dash"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1300&color=B18AE8&center=true&vCenter=true&width=720&lines=Hi%2C+this+is+Aashita!;Welcome+to+my+digital+world.;I+build+AI-powered+applications.;Always+learning%2C+always+levelling+up." alt="Animated introduction"/>
+<br/>
+<a href="https://www.linkedin.com/in/aashita-dash-b4153928a"><img src="https://img.shields.io/badge/LinkedIn-514078?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://aashitadash.my.canva.site/hi-i-m-aashita-dash"><img src="https://img.shields.io/badge/Portfolio-7655a6?style=for-the-badge&logo=firefox&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=AashitaDash&color=7655a6&style=for-the-badge&label=VISITORS" alt="Profile views"/>
+</div>
 
-### ▸ LEVEL 01 — Meet the player
+## 🎮 LEVEL 01 · Meet the player
 
-I'm Aashita, a Computer Science & Engineering student at KIIT University. I enjoy building intelligent systems, experimenting with new ideas and turning research into working software.
+```typescript
+const aashita = {
+  education: "B.Tech CSE @ KIIT University",
+  class: "Full-stack developer & AI enthusiast",
+  interests: ["Applied AI", "Software engineering", "Research"],
+  currentQuest: "Turning ideas into useful software",
+  status: "Always levelling up",
+};
+```
 
-**Current quest:** Build useful products at the intersection of AI and software engineering.
+## ⚔️ LEVEL 02 · Quest log
 
-### ▸ LEVEL 02 — Quest log
 
 | Project | Field |
 | :--- | :--- |
@@ -17,26 +31,47 @@ I'm Aashita, a Computer Science & Engineering student at KIIT University. I enjo
 | [SAP Vendor Management](https://github.com/AashitaDash/vendor-management-sap-cap) | Enterprise software |
 | [GlassyUI Components](https://github.com/AashitaDash/GlassyUI-Components) | Interface design |
 
-### ▸ LEVEL 03 — Skill inventory
 
-| Domain | Tools |
-| :--- | :--- |
-| Frontend | React · TypeScript · JavaScript · Tailwind CSS |
-| Backend | Python · FastAPI · Flask · Django · Node.js |
-| Data & AI | SQL · FAISS · NLP · Machine Learning |
-| Engineering | Git · Docker · C++ · Java |
+## 🧰 LEVEL 03 · Skill inventory
 
-### ▸ LEVEL 04 — Achievements unlocked
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts&theme=dark" alt="Programming languages"/>
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind,bootstrap&theme=dark" alt="Frontend tools"/>
+
+**Backend & databases**
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,django,nodejs,express,mysql,sqlite&theme=dark" alt="Backend tools"/>
+
+**Engineering toolkit**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode&theme=dark" alt="Engineering tools"/>
+
+</div>
+
+## 🏅 LEVEL 04 · Achievements unlocked
+
 
 - Published research on generative artificial intelligence — IJSAT, 2025
 - SAP BTP certification
 - GirlScript Summer of Code contributor
 - Public speaking and content team leadership
 
-### ▸ LEVEL 05 — Connect
 
-[LinkedIn](https://www.linkedin.com/in/aashita-dash-b4153928a) · [Portfolio](https://aashitadash.my.canva.site/hi-i-m-aashita-dash) · [Repository archive](https://github.com/AashitaDash?tab=repositories)
+## 📊 LEVEL 05 · Player statistics
 
----
+<div align="center">
+<img width="95%" src="https://streak-stats.demolab.com?user=AashitaDash&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+<img width="95%" src="https://github-profile-trophy.screw-hand.vercel.app/?username=AashitaDash&theme=tokyonight&no-frame=true&column=4" alt="GitHub trophies"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=AashitaDash&bg_color=171b24&color=c4a7e7&line=a78bfa&point=ffffff&hide_border=true" alt="Contribution activity graph"/>
+</div>
 
-<sub>Always a work in progress.</sub>
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ac85db,50:553b86,100:171b35&height=110&section=footer" alt="Footer"/>
+<sub>Game saved. Adventure continues.</sub>
+</div>

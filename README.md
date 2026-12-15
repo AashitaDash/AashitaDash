@@ -23,22 +23,72 @@ const aashita = {
 };
 ```
 
-## ⚔️ LEVEL 02 · Quest log
+## ⚔️ LEVEL 02 · Featured projects
 
-<a href="https://github.com/AashitaDash/national-wildlife-conservation-intelligence"><img width="48%" src="assets/quest-wildlife.svg" alt="Wildlife Intelligence"/></a> <a href="https://github.com/AashitaDash/judgementsummarizer"><img width="48%" src="assets/quest-legal.svg" alt="Judgement Summarizer"/></a>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/AashitaDash/books-recommendation"><img width="48%" src="assets/quest-books.svg" alt="Book Recommender"/></a> <a href="https://github.com/AashitaDash/f1_lap_predictor"><img width="48%" src="assets/quest-f1.svg" alt="F1 Lap Predictor"/></a>
+**[National Wildlife Conservation Intelligence](https://github.com/AashitaDash/national-wildlife-conservation-intelligence)**
 
+Conservation technology and wildlife intelligence.
 
-| Project | Field |
-| :--- | :--- |
-| [National Wildlife Conservation Intelligence](https://github.com/AashitaDash/national-wildlife-conservation-intelligence) | Conservation technology |
-| [Judgement Summarizer](https://github.com/AashitaDash/judgementsummarizer) | Legal technology |
-| [Hybrid Book Recommendation](https://github.com/AashitaDash/books-recommendation) | Machine learning |
-| [F1 Lap Predictor](https://github.com/AashitaDash/f1_lap_predictor) | Predictive modelling |
-| [SAP Vendor Management](https://github.com/AashitaDash/vendor-management-sap-cap) | Enterprise software |
-| [GlassyUI Components](https://github.com/AashitaDash/GlassyUI-Components) | Interface design |
+`Conservation` · `Software`
 
+</td>
+<td width="50%" valign="top">
+
+**[Judgement Summarizer](https://github.com/AashitaDash/judgementsummarizer)**
+
+Making legal judgments easier to understand.
+
+`Legal Tech` · `AI`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[Hybrid Book Recommendation](https://github.com/AashitaDash/books-recommendation)**
+
+Semantic book discovery using machine learning.
+
+`NLP` · `FAISS`
+
+</td>
+<td valign="top">
+
+**[F1 Lap Predictor](https://github.com/AashitaDash/f1_lap_predictor)**
+
+Exploring motorsport through predictive modelling.
+
+`Data Science` · `ML`
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**[SAP Vendor Management](https://github.com/AashitaDash/vendor-management-sap-cap)**
+
+Enterprise vendor management application.
+
+`SAP CAP` · `Enterprise`
+
+</td>
+<td valign="top">
+
+**[GlassyUI Components](https://github.com/AashitaDash/GlassyUI-Components)**
+
+Reusable interface components.
+
+`Frontend` · `UI`
+
+</td>
+</tr>
+</table>
+
+[Explore all repositories →](https://github.com/AashitaDash?tab=repositories)
 
 ## 🧰 LEVEL 03 · Skill inventory
 

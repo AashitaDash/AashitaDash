@@ -9,6 +9,8 @@
 
 ## 🎮 LEVEL 01 · Meet the player
 
+![Player character card](assets/player-card.svg)
+
 ```typescript
 const aashita = {
   education: "B.Tech CSE @ KIIT University",
@@ -33,6 +35,8 @@ const aashita = {
 
 
 ## 🧰 LEVEL 03 · Skill inventory
+
+![Animated skill tree](assets/skill-tree.svg)
 
 <div align="center">
 
@@ -62,6 +66,21 @@ const aashita = {
 - GirlScript Summer of Code contributor
 - Public speaking and content team leadership
 
+
+## 📜 Side quest · Journey log
+
+| Year | Milestone |
+|---|---|
+| 2023 | Started B.Tech in Computer Science |
+| 2025 | Published research on generative AI |
+| 2026 | Open-source contributions and applied AI projects |
+
+<details>
+<summary>🔑 Discover a secret achievement</summary>
+
+**Curiosity unlocked.** The best part of building is discovering what you didn't know yesterday.
+
+</details>
 
 ## 📊 LEVEL 05 · Player statistics
 

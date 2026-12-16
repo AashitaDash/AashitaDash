@@ -80,7 +80,9 @@ const aashita = {
 
 ![Daily public GitHub developer telemetry](assets/telemetry.svg)
 
-![Animated arcade intro](assets/arcade.svg)
+[![Play Aashita's Coding Quest](assets/arcade.svg)](https://aashitadash.github.io/AashitaDash/quest.html)
+
+**[▶ Play Aashita’s Coding Quest](https://aashitadash.github.io/AashitaDash/quest.html)** — Five levels, collectible gems, jumping, bugs, XP and health. Keyboard or touch controls.
 
 ![Pac-Man contribution animation](https://raw.githubusercontent.com/AashitaDash/AashitaDash/output/pacman-contribution-graph-dark.svg)
 

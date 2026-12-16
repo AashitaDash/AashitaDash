@@ -63,6 +63,8 @@ const aashita = {
 
 ![Achievements: Published researcher, SAP BTP certified, GirlScript Summer of Code contributor, public speaking and content team leadership](assets/achievement-bento.svg)
 
+![Developer passport](assets/passport.svg)
+
 ## 📜 Side quest · Journey log
 
 ![2023: Started B.Tech CSE. 2025: Published generative AI research. 2026: Open-source contributions and applied AI projects.](assets/journey-timeline.svg)
@@ -77,6 +79,8 @@ const aashita = {
 ## 📊 LEVEL 05 · Player activity
 
 ![Daily public GitHub developer telemetry](assets/telemetry.svg)
+
+![Animated arcade intro](assets/arcade.svg)
 
 ![Pac-Man contribution animation](https://raw.githubusercontent.com/AashitaDash/AashitaDash/output/pacman-contribution-graph-dark.svg)
 
